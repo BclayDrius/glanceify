@@ -15,12 +15,36 @@ Reloj · agentes de IA · mensajes · correo · calendario · pendientes · mét
 
 [English](README.md) · **Español** · [Documentación](docs/REFERENCE.es.md) · [Sitio web](https://bclaydrius.github.io/glanceify/)
 
-<a href="assets/video/glanceify-intro.mp4">
-  <img src="assets/screens/hero.png" alt="Glanceify a pantalla completa en la pantalla integrada de un MacBook Pro" width="100%" />
-</a>
-<sub>Datos de demostración. ▶ <a href="assets/video/glanceify-intro.mp4">Mira el recorrido de 1 minuto</a></sub>
+<img src="assets/gif/hook.gif" alt="¿Sabías que la pantalla de tu Mac puede hacer mucho más que solo mostrar contenido? — intro de Glanceify" width="62%" />
+
+<sub>Datos de demostración. ▶ <a href="https://github.com/BclayDrius/glanceify/raw/main/assets/video/glanceify-intro.mp4?raw=1">Mira el recorrido completo de 1 minuto (MP4)</a> · <a href="https://github.com/BclayDrius/glanceify/raw/main/assets/video/glanceify-social.mp4?raw=1">Versión vertical para redes</a></sub>
+
+<img src="assets/screens/hero.png" alt="Glanceify a pantalla completa en la pantalla integrada de un MacBook Pro" width="100%" />
+
 
 </div>
+
+---
+
+## Míralo en movimiento
+
+<table><tr>
+<td width="50%"><img src="assets/gif/name-dashboard.gif" alt="Glanceify dashboard reveal" /></td>
+<td width="50%"><img src="assets/gif/widgets.gif" alt="Clock, messages, calendar and to-dos widgets" /></td>
+</tr><tr>
+<td><img src="assets/gif/agents-audio.gif" alt="AI agents, per-app volume and system stats" /></td>
+<td><img src="assets/gif/open-source.gif" alt="Open source, free, no conditions" /></td>
+</tr></table>
+
+Gratis, de código abierto (MIT) y sin ninguna condición. Aportar siempre es bienvenido: issues, ideas y pull requests.
+
+<details><summary>📱 Versión vertical para TikTok / Reels / Shorts</summary>
+
+<img src="assets/gif/social-vertical.gif" alt="Glanceify vertical social cut" width="240" />
+
+
+
+</details>
 
 ---
 

@@ -1,1 +1,12 @@
-Tienes un monitor externo, y la MacBook abierta al lado. Y esa pantalla, apagada, desaprovechada. Ahora tiene nombre: Glanceify. Convierte la pantalla integrada de tu Mac en un dashboard en vivo, con Liquid Glass nativo de macOS veintiséis. Mira: el reloj, tus mensajes, tu calendario y tus pendientes, siempre a la vista. Vigila a tus agentes de inteligencia artificial: Claude Code, Antigravity, Codex. Sabes quién trabaja, y quién te está esperando. Controla el volumen de cada aplicación por separado, mira las letras sincronizadas, y monitorea tu equipo: procesador, memoria y temperaturas. Todo con apenas dos por ciento de CPU. Es privado: todo se queda en tu Mac. Es gratis, de código abierto, y lo creó Barclay Leach. Descárgalo hoy en GitHub: Glanceify.
+¿Sabías que la pantalla de tu Mac puede hacer mucho más que solo mostrar contenido?
+Mira: tienes un monitor externo, y la pantalla de tu MacBook ahí, apagada.
+Eso se acabó. Te presento Glanceify.
+Convierte la pantalla integrada de tu Mac en un dashboard en vivo, con Liquid Glass nativo.
+El reloj, tus mensajes, tu calendario y tus pendientes, siempre a la vista.
+¿Trabajas con agentes de inteligencia artificial? Mira quién trabaja, y quién te está esperando.
+Controla el volumen de cada aplicación, y mira las letras sincronizadas.
+Vigila tu equipo: procesador, memoria y temperaturas, con apenas dos por ciento de CPU.
+Es rápido, fluido, y totalmente privado: todo se queda en tu Mac.
+Es de código abierto. Totalmente gratis, sin ninguna condición.
+¿Quieres aportar? Siempre es bienvenido.
+Descárgalo hoy en GitHub: Glanceify.

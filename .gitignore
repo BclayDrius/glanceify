@@ -13,3 +13,5 @@ video-work/
 video/public/voz.wav
 video/out/
 video/node_modules/
+video/public/*.wav
+video/out/
