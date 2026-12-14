@@ -1,0 +1,18 @@
+{
+  "id": "bento",
+  "name": "Bento",
+  "order": 2,
+  "grid": [290, 188],
+  "background": { "kind": "grid" },
+  "areas": [
+    { "widget": "clock",     "rect": [4, 9, 116, 94] },
+    { "widget": "messages",  "rect": [4, 106, 56, 78] },
+    { "widget": "mail",      "rect": [63, 106, 57, 78] },
+    { "widget": "resources", "rect": [123, 9, 70, 108] },
+    { "widget": "media",     "rect": [123, 120, 70, 64] },
+    { "widget": "agents",    "rect": [196, 9, 90, 40] },
+    { "widget": "calendar",  "rect": [196, 52, 90, 38] },
+    { "widget": "todos",     "rect": [196, 93, 90, 34] },
+    { "widget": "temps",     "rect": [196, 130, 90, 54] }
+  ]
+}

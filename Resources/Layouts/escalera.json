@@ -1,0 +1,18 @@
+{
+  "id": "escalera",
+  "name": "Escalera",
+  "order": 1,
+  "grid": [290, 188],
+  "background": { "kind": "stairs" },
+  "areas": [
+    { "widget": "clock",     "rect": [51, 10, 188, 58] },
+    { "widget": "temps",     "rect": [96, 71, 98, 44] },
+    { "widget": "media",     "rect": [4, 71, 52, 55] },
+    { "widget": "agents",    "rect": [4, 129, 52, 55] },
+    { "widget": "messages",  "rect": [59, 92, 34, 92] },
+    { "widget": "mail",      "rect": [96, 118, 47.5, 66] },
+    { "widget": "todos",     "rect": [146.5, 118, 47.5, 66] },
+    { "widget": "calendar",  "rect": [197, 92, 34, 92] },
+    { "widget": "resources", "rect": [234, 71, 52, 113] }
+  ]
+}

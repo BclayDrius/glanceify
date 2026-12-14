@@ -1,0 +1,15 @@
+.build/
+build/
+*.trace
+.DS_Store
+.omc/
+.env
+.env.*
+*.p12
+*.mobileprovision
+site/dist/
+node_modules/
+video-work/
+video/public/voz.wav
+video/out/
+video/node_modules/

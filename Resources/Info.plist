@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>es</string>
+    <key>CFBundleDisplayName</key>
+    <string>Glanceify</string>
+    <key>CFBundleExecutable</key>
+    <string>Glanceify</string>
+    <key>CFBundleIconFile</key>
+    <string>Glanceify</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.glanceify.Glanceify</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Glanceify</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>__BUILD__</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSSupportsAutomaticTermination</key>
+    <false/>
+    <key>NSSupportsSuddenTermination</key>
+    <false/>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Glanceify muestra lo que queda de hoy y lo de mañana en tu calendario.</string>
+    <key>NSContactsUsageDescription</key>
+    <string>Glanceify muestra el nombre de quien te escribe por iMessage en vez de su número.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Para subir o bajar el volumen de cada aplicación por separado. El audio no se graba ni sale de esta Mac.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Mientras Jarvis habla, Glanceify escucha si le dices «thank you» o «shut up». Solo durante su voz.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Para entender «thank you» o «shut up» mientras Jarvis habla. Se reconoce en esta Mac.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Glanceify muestra tus pendientes y te deja añadirlos, completarlos y borrarlos.</string>
+</dict>
+</plist>

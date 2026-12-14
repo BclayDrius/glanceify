@@ -1,0 +1,18 @@
+{
+  "id": "arco",
+  "name": "Arco",
+  "order": 5,
+  "grid": [290, 188],
+  "background": { "kind": "arc" },
+  "areas": [
+    { "widget": "clock",     "rect": [70, 30, 150, 73] },
+    { "widget": "resources", "rect": [70, 106, 150, 34] },
+    { "widget": "todos",     "rect": [70, 143, 58, 41] },
+    { "widget": "temps",     "rect": [131, 143, 89, 41] },
+    { "widget": "messages",  "rect": [4, 48, 62, 66] },
+    { "widget": "mail",      "rect": [4, 117, 62, 67] },
+    { "widget": "media",     "rect": [224, 38, 62, 48] },
+    { "widget": "agents",    "rect": [224, 89, 62, 45] },
+    { "widget": "calendar",  "rect": [224, 137, 62, 47] }
+  ]
+}

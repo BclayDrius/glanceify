@@ -1,0 +1,15 @@
+# Glanceify
+
+> Glanceify is a free, open-source (MIT) macOS 26 app that turns a MacBook's built-in screen into a live Liquid Glass dashboard while an external monitor is the main display. It shows a clock, AI coding agents (Claude Code, Antigravity, Codex, Gemini), messages, mail, calendar, to-dos, system metrics, now-playing with lyrics and a per-app volume mixer. Created by Barclay Leach (https://barclayleach.com), founder of Cernext (https://cernextec.com).
+
+## Docs
+- [README](https://github.com/BclayDrius/glanceify/blob/main/README.md): what it solves, features, install, FAQ
+- [Spanish README](https://github.com/BclayDrius/glanceify/blob/main/README.es.md)
+- [Technical reference (Spanish)](https://github.com/BclayDrius/glanceify/blob/main/docs/REFERENCE.es.md)
+- [Lyrics engine](https://github.com/BclayDrius/glanceify/blob/main/docs/LYRICS.md)
+
+## Key facts
+- Platform: macOS 26+ (Apple silicon recommended). Windows edition in progress.
+- License: MIT. Zero third-party dependencies. Swift 6.2, SwiftUI + AppKit.
+- Use case: leave the MacBook lid open next to an external monitor and use the built-in display as an always-on dashboard.
+- Privacy: local-first, no analytics, no accounts; AI copilot is optional and never sends messages.

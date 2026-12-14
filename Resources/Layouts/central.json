@@ -1,0 +1,18 @@
+{
+  "id": "central",
+  "name": "Central",
+  "order": 3,
+  "grid": [290, 188],
+  "background": { "kind": "grid" },
+  "areas": [
+    { "widget": "clock",     "rect": [114, 9, 62, 175], "variant": "vertical" },
+    { "widget": "temps",     "rect": [4, 9, 50, 101] },
+    { "widget": "messages",  "rect": [57, 9, 54, 49] },
+    { "widget": "mail",      "rect": [57, 61, 54, 49] },
+    { "widget": "resources", "rect": [4, 113, 107, 71] },
+    { "widget": "media",     "rect": [179, 9, 107, 50] },
+    { "widget": "agents",    "rect": [179, 62, 107, 40] },
+    { "widget": "calendar",  "rect": [179, 105, 107, 38] },
+    { "widget": "todos",     "rect": [179, 146, 107, 38] }
+  ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Glanceify, please cite it as below."
+title: "Glanceify: a Liquid Glass dashboard for your MacBook's built-in screen"
+type: software
+license: MIT
+authors:
+  - family-names: Leach
+    given-names: Barclay
+    website: "https://barclayleach.com"
+repository-code: "https://github.com/BclayDrius/glanceify"
+keywords: [macOS, dashboard, SwiftUI, Liquid Glass, second screen, AI agents]
